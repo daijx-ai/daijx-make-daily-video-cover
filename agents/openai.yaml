@@ -1,0 +1,4 @@
+interface:
+  display_name: "日更视频封面"
+  short_description: "从成片、截图或脚本挑画面，给短视频做横竖封面并逐字核对标题"
+  default_prompt: "用 $daijx-make-daily-video-cover 给这条视频选一个能说明看点的画面，做横竖封面并给我看手机小图。"
